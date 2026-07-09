@@ -1,0 +1,9 @@
+Pienso que la interfaz de la plataforma debe estar diseñada bajo un enfoque limpio, intuitivo y con un orden visual claro para facilitar la participación comunitaria.
+
+Formulario de Registro: En la parte superior se ubicará un formulario sencillo para crear una causa, el cual incluirá campos exclusivos para el título de la iniciativa, una descripción detallada de la problemática y la fecha de registro.
+
+Vista de Causas Disponibles: Abajo se desplegará una sección tipo rejilla (grid) que funcionará como un tablero público para visualizar todas las causas activas en la comunidad de manera organizada.
+
+Acción y Contador: Cada causa dentro de la lista contará con su propio botón dinámico para "Apoyar Causa", ubicado justo al lado de un contador numérico visible que se actualizará en tiempo real para mostrar el total de respaldos recibidos.
+
+Privacidad Visual: Para garantizar un entorno seguro, el diseño priorizará la estética y la claridad, omitiendo por completo cualquier tipo de información privada, nombres o datos sensibles de los usuarios que interactúan en la plataforma.

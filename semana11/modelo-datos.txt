@@ -1,0 +1,23 @@
+Entidad: Reporte_Incidencia
+
+Campos principales:
+- id (Identificador único numérico)
+- categoria (Tipo de obra o problema, ej: vial vial, alumbrado)
+- descripcion (Detalle técnico de la irregularidad encontrada)
+- estado (Estado actual: Pendiente, En Revisión, Resuelto)
+- fecha_creacion (Fecha y hora del registro)
+
+Propósito:
+Almacenar de manera organizada las denuncias y alertas del territorio sobre obras públicas para poder realizar auditorías y veedurías institucionales eficaces.
+
+Entidad: Historial_Estado
+
+Campos principales:
+- id (Identificador único numérico)
+- reporte_id (Relación directa con la entidad Reporte_Incidencia)
+- estado_anterior (Estado en el que se encontraba la alerta)
+- estado_nuevo (Estado asignado tras la revisión actual)
+- fecha_cambio (Fecha y hora exacta de la modificación)
+
+Propósito:
+Registrar de forma cronológica la trazabilidad de los avances de cada reporte, permitiendo verificar los tiempos de respuesta y auditar el manejo interno de la plataforma

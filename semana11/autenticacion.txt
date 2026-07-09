@@ -1,0 +1,7 @@
+Pienso que el login es el proceso técnico que permite identificar y validar la identidad de un usuario mediante credenciales seguras antes de otorgarle acceso a las funciones del sistema.
+
+Por esta razón, es fundamental proteger ciertas rutas internas de la aplicación, ya que estas contienen bases de datos privadas, historiales de denuncias o paneles de administración que no deben ser visibles para todo el público.
+Al restringir estas rutas, evitamos de forma directa que personas no autorizadas modifiquen, eliminen o manipulen la información estratégica recopilada por la comunidad.
+
+Finalmente, considero crucial que nunca se exponga públicamente información sensible como contraseñas, documentos de identidad, números de teléfono, correos electrónicos, tokens de acceso ni claves de API.
+Proteger estos datos sensibles bajo un esquema estricto de autenticación es lo único que garantiza la privacidad, evita el uso indebido de la información y blinda la seguridad integral de todo el territorio.
